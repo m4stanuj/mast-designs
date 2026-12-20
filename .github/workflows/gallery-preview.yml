@@ -15,3 +15,16 @@ jobs:
           node-version: '22'
       - run: node scripts/build-gallery.mjs
       - run: node scripts/verify-gallery.mjs
+
+      - name: Inspect responsive archive and filter behavior
+        run: |
+          npm install --prefix "$RUNNER_TEMP/gallery" --ignore-scripts --no-audit --no-fund playwright-core@1.51.1
+          cp scripts/check-browser.mjs "$RUNNER_TEMP/gallery/"
+          python3 -m http.server 4188 --bind 127.0.0.1 --directory dist-gallery &
+          trap 'kill $!' EXIT
+          node "$RUNNER_TEMP/gallery/check-browser.mjs"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gallery-review
+          path: gallery-shots/
+          retention-days: 5

@@ -26,7 +26,7 @@
     {"slug":"original-studio","name":"ORIGINAL STUDIO","source":"mast-anuj-site","preview":"mast-anuj-site/og-m4st.jpg", "description":"Earlier personal engineering studio"}
   ],
   "vercelProjects": [
-    {"project":"m4st","latest":"BLOCKED","disposition":"retire-duplicate","destination":"authority","source":"m4stanuj.github.io"},
+    {"project":"m4st","latest":"BLOCKED","disposition":"preserve-short-alias","alias":"m4st.vercel.app","destination":"authority","source":"m4stanuj.github.io"},
     {"project":"m4stanuj.github.io","latest":"BLOCKED","disposition":"retire-duplicate","destination":"authority","source":"m4stanuj.github.io"},
     {"project":"m4st-sky-city","latest":"READY","disposition":"retain","destination":"universe","source":"m4st-sky-city"},
     {"project":"mast-anuj-site","latest":"READY","disposition":"retain-repurpose","destination":"gallery","source":"mast-designs"},

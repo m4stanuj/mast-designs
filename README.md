@@ -41,3 +41,7 @@ Each folder is a self-contained single-page HTML design, synced to the live netw
 ## Stack
 
 Single-file HTML + CSS + JS, deployed free on Vercel. No build step, no framework, no cost.
+
+## Consolidation candidate (2026-12-20)
+
+The legacy inventory above is retained until production cutover. See [the four-destination registry](network/consolidation.json) and [cutover/rollback checklist](network/CUTOVER.md). Run `node scripts/build-gallery.mjs && node scripts/verify-gallery.mjs` to build and verify the consolidated static archive in `dist-gallery/`. This does not deploy or retire any project.

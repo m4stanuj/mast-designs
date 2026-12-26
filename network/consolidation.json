@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-12-26",
+  "status": "staged-not-cut-over",
+  "canonical": "https://mast-anuj.pages.dev",
+  "destinations": [
+    {"id":"authority","url":"https://mast-anuj.pages.dev","provider":"Cloudflare Pages","purpose":"Canonical professional identity, projects, engineering proof, services and notes"},
+    {"id":"workspace","url":"https://mast-workspace.vercel.app","provider":"Vercel","project":"mast-workspace","purpose":"MAST product and workspace workflows"},
+    {"id":"universe","url":"https://m4st-sky-city.vercel.app","provider":"Vercel","project":"m4st-sky-city","purpose":"Interactive 3D universe"},
+    {"id":"gallery","url":"https://mast-anuj.vercel.app","provider":"Vercel","project":"mast-anuj-site","purpose":"Design gallery and historical portfolio experiments"}
+  ],
+  "archives": [
+    {"slug":"core","name":"CORE","source":"mastanuj-core","preview":"mast-brutal/og-brutal.jpg", "description":"Brutalist typography and vivid geometry"},
+    {"slug":"prism","name":"PRISM","source":"mastanuj-prism","preview":"mast-glass/og-glass.jpg", "description":"Glass surfaces and layered visual depth"},
+    {"slug":"royal","name":"ROYAL","source":"mastanuj-royal","preview":"mast-luxury/og-m4st.jpg", "description":"Editorial luxury and refined composition"},
+    {"slug":"elite","name":"ELITE","source":"mastanuj-elite","preview":"m4st-premium/og-m4st.jpg", "description":"Premium engineering portfolio"},
+    {"slug":"pixel","name":"PIXEL","source":"mastanuj-pixel","preview":"mast-arcade/og-arcade.jpg", "description":"Retro arcade and pixel-inspired interface"},
+    {"slug":"comic","name":"COMIC","source":"mastanuj-comic","preview":"mast-manga/og-manga.jpg", "description":"Manga and comic-style storytelling"},
+    {"slug":"dossier","name":"DOSSIER","source":"mastanuj-dossier","preview":"mast-casefile/og-casefile.jpg", "description":"Casefile-inspired engineering narrative"},
+    {"slug":"command","name":"COMMAND","source":"mastanuj-command","preview":"mast-agent/og-agent.jpg", "description":"Agent command interface exploration"},
+    {"slug":"retro","name":"RETRO","source":"mastanuj-retro","preview":"mast-vhs/og-vhs.jpg", "description":"VHS-inspired historical portfolio"},
+    {"slug":"v1","name":"V1","source":"mastanuj-v1","preview":"m4st-v1/og-v1.jpg", "description":"Early portfolio iteration"},
+    {"slug":"m4st-v1","name":"M4ST V1","source":"m4st-v1","preview":"m4st-v1/og-v1.jpg", "description":"Separate early M4ST iteration"},
+    {"slug":"synthwave","name":"SYNTHWAVE","source":"m4st-synthwave","preview":"m4st-synthwave/og-m4st.jpg", "description":"Synthwave network concept"},
+    {"slug":"original-portfolio","name":"ORIGINAL PORTFOLIO","source":"m4stanuj","preview":"m4stanuj/og.jpg", "description":"Historical autonomous systems portfolio"},
+    {"slug":"original-studio","name":"ORIGINAL STUDIO","source":"mast-anuj-site","preview":"mast-anuj-site/og-m4st.jpg", "description":"Earlier personal engineering studio"}
+  ],
+  "vercelProjects": [
+    {"project":"m4st","latest":"BLOCKED","disposition":"preserve-short-alias","alias":"m4st.vercel.app","destination":"authority","source":"m4stanuj.github.io"},
+    {"project":"m4stanuj.github.io","latest":"BLOCKED","disposition":"retire-duplicate","destination":"authority","source":"m4stanuj.github.io"},
+    {"project":"m4st-sky-city","latest":"READY","disposition":"retain","destination":"universe","source":"m4st-sky-city"},
+    {"project":"mast-anuj-site","latest":"READY","disposition":"retain-repurpose","destination":"gallery","source":"mast-designs"},
+    {"project":"m4stanuj","latest":"READY","disposition":"archive-and-redirect","destination":"authority","archive":"original-portfolio","backupRequired":true},
+    {"project":"mast-workspace","latest":"READY","disposition":"retain","destination":"workspace","source":"MAST"},
+    {"project":"mastanuj-elite","latest":"READY","disposition":"archive","destination":"gallery","archive":"elite"},
+    {"project":"mastanuj-core","latest":"READY","disposition":"archive","destination":"gallery","archive":"core"},
+    {"project":"mastanuj-prism","latest":"READY","disposition":"archive","destination":"gallery","archive":"prism"},
+    {"project":"mastanuj-retro","latest":"READY","disposition":"archive","destination":"gallery","archive":"retro"},
+    {"project":"mastanuj-v1","latest":"READY","disposition":"archive","destination":"gallery","archive":"v1"},
+    {"project":"m4st-v1","latest":"READY","disposition":"archive","destination":"gallery","archive":"m4st-v1"},
+    {"project":"mastanuj-comic","latest":"READY","disposition":"archive","destination":"gallery","archive":"comic"},
+    {"project":"mastanuj-command","latest":"READY","disposition":"archive","destination":"gallery","archive":"command"},
+    {"project":"mastanuj-dossier","latest":"READY","disposition":"archive","destination":"gallery","archive":"dossier"},
+    {"project":"mastanuj-pixel","latest":"READY","disposition":"archive","destination":"gallery","archive":"pixel"},
+    {"project":"mastanuj-royal","latest":"READY","disposition":"archive","destination":"gallery","archive":"royal"},
+    {"project":"mast-designs-footer","latest":"READY","disposition":"archive-collection","destination":"gallery","backupRequired":true}
+  ]
+}
